@@ -1,2 +1,3 @@
-# Professional portfolio v3.0
-Static GitHub Pages website. Upload the contents of this folder to the repository root. Public PDF CVs and contact information are included with permission. Review all files before publishing.
+# Professional portfolio — v3.5
+
+Static GitHub Pages site. Upload contents to repository root. MonieLinks gallery links to the public project repository.
